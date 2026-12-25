@@ -89,6 +89,8 @@ novel-improver（改良层：双平台诊断 + 评分 + 改良）
 
 ## 快速开始
 
+如果暂未配置本地环境或还没复制 `CLAUDE.md` 项目模板，也可以先[在浏览器里直接试用网文写作方法论](https://socialistic.ai/zh/skill/novel-writing-framework-5ef43b?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink)，贴入章节正文或上传稿件即可直接跑 `novel-improver` 诊断、13 项硬指标与三章一轮自检。
+
 ### 1. 确定你要什么
 
 ```bash
